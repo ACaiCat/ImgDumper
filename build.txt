@@ -1,0 +1,3 @@
+displayName = 图片导出器
+author = Cai
+version = 0.1
